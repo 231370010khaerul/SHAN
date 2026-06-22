@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Book & Review Website</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+            background-color: #f4f6f9;
+            overflow: hidden;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 15px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 100;
+        }
+        .logo-title h1 {
+            font-size: 16px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        nav {
+            display: flex;
+            gap: 10px;
+        }
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+        .dropbtn {
+            background-color: #34495e;
+            color: white;
+            padding: 10px 16px;
+            font-size: 14px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .dropbtn:hover, .dropdown:hover .dropbtn {
+            background-color: #1abc9c;
+        }
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            right: 0;
+            background-color: white;
+            min-width: 280px;
+            box-shadow: 0px 8px 16px rgba(0,0,0,0.15);
+            border-radius: 4px;
+            overflow: hidden;
+            z-index: 1000;
+        }
+        /* Mengatur posisi dropdown agar tidak keluar layar jika di sebelah kanan */
+        .dropdown-left .dropdown-content {
+            right: auto;
+            left: 0;
+        }
+        .dropdown-content a {
+            color: #333;
+            padding: 12px 16px;
+            text-decoration: none;
+            display: block;
+            font-size: 13px;
+            border-bottom: 1px solid #eee;
+            transition: background 0.2s;
+        }
+        .dropdown-content a:hover {
+            background-color: #f1f1f1;
+            color: #1abc9c;
+        }
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+        .container {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            background: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-title">
+            <h1>Portal Digital Edukasi</h1>
+        </div>
+        <nav>
+            <a href="cover.html" target="contentFrame" class="dropbtn" style="text-decoration:none;">Beranda</a>
+            
+            <div class="dropdown dropdown-left">
+                <button class="dropbtn">Materi E-Book Hadis ▼</button>
+                <div class="dropdown-content">
+                    <a href="prinsip-dasar.html" target="contentFrame">1. Prinsip Dasar Non-Kekerasan</a>
+                    <a href="nilai-humanis.html" target="contentFrame">2. Nilai Humanis & Kasih Sayang</a>
+                    <a href="konsep-ketegasan.html" target="contentFrame">3. Konsep Ketegasan</a>
+                    <a href="pembentukan-karakter.html" target="contentFrame">4. Karakter & Kesabaran</a>
+                    <a href="relasi-pendidik.html" target="contentFrame">5. Relasi Pendidik & Anak Didik</a>
+                    <a href="implikasi-karakter.html" target="contentFrame">6. Implikasi & Tujuan Karakter</a>
+                    <a href="profil.html" target="contentFrame">7. Profil Penulis & Sinopsis</a>
+                </div>
+            </div>
+
+            <div class="dropdown">
+                <button class="dropbtn">Review Website ▼</button>
+                <div class="dropdown-content">
+                    <a href="review1.pdf" target="contentFrame">Review Website 1 (PDF)</a>
+                    <a href="review2.pdf" target="contentFrame">Review Website 2 (PDF)</a>
+                    <a href="review3.pdf" target="contentFrame">Review Website 3 (PDF)</a>
+                    <a href="review4.pdf" target="contentFrame">Review Website 4 (PDF)</a>
+                    <a href="review5.pdf" target="contentFrame">Review Website 5 (PDF)</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <iframe src="cover.html" name="contentFrame"></iframe>
+    </div>
+
+</body>
+</html>
